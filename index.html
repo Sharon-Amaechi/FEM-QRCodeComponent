@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | QR code component</title>
+
+  <style>
+    body{
+      margin: 0;
+      padding: 0;
+       background-color: rgb(213,225,239);
+      
+    }
+    .card-container{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 95vh;
+    }
+
+    .container{
+      width: 320px;
+      height: 450px;
+      border-radius: 20px;
+      padding-top: 16px;
+      padding-right: 10px;
+      padding-bottom: 16px;
+      padding-left: 10px;
+      background-color: white;
+    }
+
+    .image-container{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    img{
+      width: 288px;
+      border-radius: 10px;
+    }
+
+    .content-bottom{
+      width: 288px;
+      height: 100px;
+      padding: 16px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1{
+      font-size: 22px;
+      font-weight: 900;
+      color: rgb(31 49 79);
+      padding-bottom: 16px;
+      margin: 0;
+      font-family: "Outfit", sans-serif;
+      font-weight: 700;
+    }
+
+    p{
+      font-size: 15px;
+      color: rgb(104 119 141);
+      text-align: center;
+      margin: 0;
+      width: 250px;
+      font-family: "Outfit", sans-serif;
+      font-weight: 400;
+    }
+    .attribution { font-size: 12px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    @media (max-width:375px ) {
+      .card-container{
+
+      }
+      .container{
+        width: 300px;
+        height: 400px;
+        padding-top: 10px;
+        padding-right: 0px;
+        padding-bottom: 10px;
+        padding-left: 0px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        }
+        
+        
+      .image-container{
+        width: 260px;
+      }
+
+      img{
+        width: 100%;
+      
+      }
+
+      .content-bottom{
+        width: 250px;
+        height: 131px;
+        padding: 16px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      h1{
+        font-size: 20px;
+        padding-bottom: 16px;
+        margin: 0;
+      }
+
+      p{
+        font-size: 13px;
+        text-align: center;
+        margin: 0;
+        width: 230px;
+      }
+       }
+  </style>
+</head>
+<body>
+  <div class="card-container">
+    <div class="container">
+      <div class="image-container" >
+        <img src="./images/image-qr-code.png" alt=" qr-code">
+  
+      </div>
+      <div class="content-bottom">
+          <h1>
+          Improve your front-end skills by building projects
+          </h1>
+    
+          <p>
+            Scan the QR code to visit Frontend Mentor and take your coding skills to the next level
+          </p>
+        </div>
+    </div>
+  </div>
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Sharon Amaechi</a>.
+  </div>
+</body>
+</html>
